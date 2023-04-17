@@ -1,9 +1,9 @@
 Welcome to the Embedded-Iris wiki!
 
-Vaishnav(2815238M) 
-Shawn(2640985M)
-Navneet Kanna(2805480V)
-Sisin(2836836S)
+Vaishnav Raj Moorkoth (2815238M) 
+Shawn (2640985M)
+Navneet Kanna (2805480V)
+Sisin (2836836S)
 
 # Embedded Iris
 Welcome to the Embedded-Iris wiki!
