@@ -1,1 +1,0 @@
-This is the flowchart of our Object detection algorithm. We are using the YOLOv5 model. 
