@@ -24,3 +24,8 @@ We are using the YOLOv5 Model trained on the coco dataset to detect objects. Fir
 
 ![circuit diagram](https://user-images.githubusercontent.com/125972234/232619197-55a42294-c763-4abb-b74f-f10986a5e3b8.jpg)
 
+
+# Overview of the flowchart
+
+![Embedded Iris](https://user-images.githubusercontent.com/123562792/232620022-bc8cf761-726a-43e0-92f4-daac513a2664.png)
+
