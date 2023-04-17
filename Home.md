@@ -15,4 +15,4 @@ Obstacle detection is one of the major functions of the Embedded Iris. Using an 
 
 # Object Detection Function
 We are using the YOLOv5 Model trained on the coco dataset to detect objects. First we load the net. Then we do a forward pass with the image captured which outputs 25,200 detections. Then we iterate through each of them and choose only the good ones based on a threshold. Next we perform minMaxLoc and acquire index of best class score. If class score is above a threshold it means that it is a good detection and perform NMS on them. Then we get the corresponding class names.
-(https://github.com/NavneetKanna/Embedded-Iris/blob/main/Images/od_flowchart.png?raw=true)
+![OD_Flowchart](https://github.com/NavneetKanna/Embedded-Iris/blob/main/Images/od_flowchart.png?raw=true)
