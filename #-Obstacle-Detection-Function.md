@@ -1,0 +1,2 @@
+Obstacle detection is one of the major functions of the Embedded Iris. Using an ultrasonic sensor ultrasonic rays are continuously emitted and received using the emitter-receiver, by calculating the ray's travel time the distance between the obstacle and the user is calculated. The user will be warned about the obstacle.
+![obstacle detection_page-0001](https://user-images.githubusercontent.com/125972234/232617816-5cacc9be-8326-4bd0-bf61-56824ff912a9.jpg)
