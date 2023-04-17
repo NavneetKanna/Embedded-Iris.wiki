@@ -9,8 +9,10 @@ The OCR function is called when the button for the interrupt is pushed by the us
 ![OCR_flowchart](https://user-images.githubusercontent.com/123562792/232617304-25f7c690-61ab-47a1-b607-495e374e2927.png)
 
 
+# Obstacle Detection Function
+Obstacle detection is one of the major functions of the Embedded Iris. Using an ultrasonic sensor ultrasonic rays are continuously emitted and received using the emitter-receiver, by calculating the ray's travel time the distance between the obstacle and the user is calculated. The user will be warned about the obstacle.
   
 
 # Object Detection Function
-We are using the YOLOv5 Model trained on the coco dataset to detect objects. First we load the net. Then we do a forward pass with the image captured wich outputs 25,200 detections. Then we iterate through each of them and choose only the good ones based on a threshold. Next we perform minMaxLoc and acquire index of best class score. If class score is above a threshold it means that it is a good detection and perform NMS on them. Then we get the corresponding class names.
+We are using the YOLOv5 Model trained on the coco dataset to detect objects. First we load the net. Then we do a forward pass with the image captured which outputs 25,200 detections. Then we iterate through each of them and choose only the good ones based on a threshold. Next we perform minMaxLoc and acquire index of best class score. If class score is above a threshold it means that it is a good detection and perform NMS on them. Then we get the corresponding class names.
 [object_detection_flowchart (1).pdf](https://github.com/NavneetKanna/Embedded-Iris/files/11256070/object_detection_flowchart.1.pdf)
